@@ -1,0 +1,29 @@
+<svg width="880" height="660" viewBox="0 0 880 660" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="880" height="660" rx="32" fill="url(#paint0_linear_1_1)"/>
+<rect x="48" y="56" width="784" height="548" rx="28" fill="white" fill-opacity="0.85"/>
+<rect x="84" y="124" width="180" height="28" rx="14" fill="#6C63FF" fill-opacity="0.12"/>
+<rect x="84" y="176" width="220" height="24" rx="12" fill="#6C63FF" fill-opacity="0.2"/>
+<rect x="84" y="220" width="292" height="16" rx="8" fill="#6C63FF" fill-opacity="0.16"/>
+<rect x="84" y="256" width="244" height="16" rx="8" fill="#6C63FF" fill-opacity="0.1"/>
+<rect x="84" y="316" width="304" height="198" rx="20" fill="#F3F2FF"/>
+<rect x="436" y="124" width="360" height="156" rx="20" fill="#F3F2FF"/>
+<rect x="436" y="308" width="360" height="140" rx="20" fill="#F8F7FF"/>
+<rect x="436" y="476" width="360" height="104" rx="20" fill="#F3F2FF"/>
+<rect x="584" y="92" width="140" height="12" rx="6" fill="#C0B9FF"/>
+<rect x="664" y="92" width="80" height="12" rx="6" fill="#E4E1FF"/>
+<rect x="120" y="348" width="232" height="12" rx="6" fill="#C0B9FF"/>
+<rect x="120" y="376" width="172" height="12" rx="6" fill="#E4E1FF"/>
+<rect x="456" y="340" width="120" height="12" rx="6" fill="#C0B9FF"/>
+<rect x="456" y="368" width="200" height="12" rx="6" fill="#E4E1FF"/>
+<rect x="456" y="520" width="180" height="12" rx="6" fill="#C0B9FF"/>
+<rect x="456" y="548" width="220" height="12" rx="6" fill="#E4E1FF"/>
+<circle cx="134" cy="96" r="12" fill="#6C63FF"/>
+<circle cx="166" cy="96" r="12" fill="#E4E1FF"/>
+<circle cx="198" cy="96" r="12" fill="#F3F2FF"/>
+<defs>
+<linearGradient id="paint0_linear_1_1" x1="52.5" y1="48" x2="828" y2="648" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F1F0FF"/>
+<stop offset="1" stop-color="#E4E1FF"/>
+</linearGradient>
+</defs>
+</svg>
